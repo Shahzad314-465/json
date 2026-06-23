@@ -14,5 +14,15 @@
         "name" : "aman",
         "age" : 8 ,
         "state" : "lucknow"
+    },
+    {
+        "name" : "ranjan",
+        "mob" : 87875432,
+        "gender" : "Male"
+    },
+    {
+        "name" : "abdullah",
+        "School" : "central school",
+        "address" : "saguna mainpura patna"
     }
 ]
