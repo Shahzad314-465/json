@@ -14,5 +14,10 @@
         "name" : "aman",
         "age" : 8 ,
         "state" : "lucknow"
+    },
+    {
+        "name" : "ranjan",
+        "mob" : 87875432,
+        "gender" : "Male"
     }
 ]
