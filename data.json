@@ -1,0 +1,18 @@
+[
+    {
+        "name" :"shahzad",
+        "age" : 12,
+        "gender" : "male"
+
+    },
+    {
+        "name" : "reyaz",
+        "age" : 32 ,
+        "city" : "bihar"
+    },
+    {
+        "name" : "aman",
+        "age" : 8 ,
+        "state" : "lucknow"
+    }
+]
